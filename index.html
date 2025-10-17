@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos de los Teleprocesos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <p>Nombre: Diego Sosa</p>
+                <p>CI: 30887624</p>
+            </div>
+            <h3>Materia: Teleprocesos</h3>
+            <div class="materia">
+                <h2>Fundamentos de los teleprocesos</h2>
+            </div>
+        </header>
+        
+        <section class="indice">
+            <h2>ÍNDICE</h2>
+            <ul>
+                <li><a href="#introduccion">1. Introducción</a></li>
+                <li><a href="#definicion">2. ¿Qué son los Teleprocesos?</a></li>
+                <li><a href="#objetivos">3. Objetivos Principales</a></li>
+                <li><a href="#componentes">4. Componentes Básicos</a></li>
+                <li><a href="#caracteristicas">5. Características Clave</a></li>
+                <li><a href="#tipos">6. Tipos de Teleproceso</a></li>
+                <li><a href="#evolucion">7. Evolución y Legado</a></li>
+            </ul>
+        </section>
+        
+        <section class="contenido">
+            <article id="introduccion">
+                <h2>1. Introducción</h2>
+                <p>Los teleprocesos representan un concepto fundamental en la historia de la informática que sentó las bases para los sistemas distribuidos y la computación en red moderna. Aunque el término era más común entre las décadas de 1960 y 1980, sus principios fundamentales continúan siendo relevantes en la arquitectura de sistemas contemporáneos.</p>
+            </article>
+            
+            <article id="definicion">
+                <h2>2. ¿Qué son los Teleprocesos?</h2>
+                <p>Un teleproceso (del inglés <em>teleprocessing</em>) se refiere al proceso de tratar datos a distancia. Consiste en la capacidad de una computadora central (o "host") de comunicarse y procesar información proveniente de terminales remotas a través de una red de telecomunicaciones.</p>
+                <p>La idea central es separar físicamente la entrada/salida de datos del lugar donde se realiza el procesamiento principal, permitiendo el acceso remoto a recursos computacionales centralizados.</p>
+            </article>
+            
+            <article id="objetivos">
+                <h2>3. Objetivos Principales</h2>
+                <p>Los sistemas de teleproceso se desarrollaron para cumplir con varios objetivos fundamentales:</p>
+                <ul>
+                    <li><strong>Acceso Remoto:</strong> Permitir que usuarios en ubicaciones geográficas distintas utilicen los recursos de una computadora central.</li>
+                    <li><strong>Tiempo Compartido (Time-Sharing):</strong> Varios usuarios pueden acceder y trabajar en la misma computadora central de forma simultánea.</li>
+                    <li><strong>Procesamiento en Tiempo Real (Real-Time):</strong> Procesar transacciones en el momento en que ocurren, actualizando la base de datos central inmediatamente.</li>
+                    <li><strong>Centralización de la Información:</strong> Mantener datos y lógica de negocio en un servidor central para garantizar consistencia y seguridad.</li>
+                </ul>
+            </article>
+            
+            <article id="componentes">
+                <h2>4. Componentes Básicos</h2>
+                <p>Un sistema clásico de teleproceso consta de los siguientes elementos fundamentales:</p>
+                <table>
+                    <tr>
+                        <th>Componente</th>
+                        <th>Función</th>
+                    </tr>
+                    <tr>
+                        <td>Computadora Central (Host)</td>
+                        <td>Cerebro del sistema donde reside el poder de cálculo, aplicaciones y bases de datos</td>
+                    </tr>
+                    <tr>
+                        <td>Terminales</td>
+                        <td>Dispositivos remotos utilizados por los usuarios para introducir y visualizar datos</td>
+                    </tr>
+                    <tr>
+                        <td>Líneas de Comunicación</td>
+                        <td>Medio físico que conecta terminales con la computadora central</td>
+                    </tr>
+                    <tr>
+                        <td>Controladora de Comunicaciones</td>
+                        <td>Computadora especializada que maneja el tráfico de comunicaciones</td>
+                    </tr>
+                    <tr>
+                        <td>Módem</td>
+                        <td>Convierte señales digitales en analógicas para transmisión telefónica</td>
+                    </tr>
+                </table>
+                <p><strong>Esquema Conceptual:</strong> Terminal → Módem → Línea Telefónica → Módem → Controladora de Comunicaciones → Computadora Central</p>
+            </article>
+            
+            <article id="caracteristicas">
+                <h2>5. Características Clave</h2>
+                <ul>
+                    <li><strong>Interactividad:</strong> Comunicación bidireccional en "conversación" entre usuario y sistema.</li>
+                    <li><strong>Sincronía:</strong> Respuesta a peticiones en tiempo determinado, vital para transacciones.</li>
+                    <li><strong>Confiabilidad:</strong> Mecanismos robustos para detectar y corregir errores en transmisión.</li>
+                    <li><strong>Seguridad:</strong> Control centralizado de acceso y auditoría de operaciones.</li>
+                </ul>
+            </article>
+            
+            <article id="tipos">
+                <h2>6. Tipos de Teleproceso</h2>
+                <ul>
+                    <li><strong>Teleproceso Conversacional:</strong> Interacción directa del usuario con el sistema en tiempo real (ej: cajero automático).</li>
+                    <li><strong>Teleproceso por Lotes Remotos (RJE):</strong> Envío de trabajos desde terminales remotas para procesamiento posterior.</li>
+                </ul>
+            </article>
+            
+            <article id="evolucion">
+                <h2>7. Evolución y Legado</h2>
+                <p>El concepto de teleproceso es el antecesor directo de la arquitectura Cliente-Servidor y de toda la computación en red actual:</p>
+                <ul>
+                    <li><strong>Terminal Tonto → Cliente Rico:</strong> Evolución hacia PCs y smartphones con capacidad de procesamiento propia.</li>
+                    <li><strong>Líneas Telefónicas → Internet:</strong> Transición hacia redes LAN, WAN y finalmente Internet.</li>
+                    <li><strong>Mainframe → Servidores en la Nube:</strong> Transformación hacia granjas de servidores y centros de datos en la nube.</li>
+                </ul>
+                <p><strong>Ejemplos modernos:</strong> Aplicaciones de banca móvil, páginas web que consultan bases de datos, sistemas de punto de venta (POS).</p>
+            </article>
+        </section>
+        
+        <footer>
+        </footer>
+    </div>
+</body>
+</html>
